@@ -2,10 +2,6 @@
   <img src="https://readme-typing-svg.herokuapp.com/?font=JetBrains+Mono&weight=600&size=30&pause=1000&color=58A6FF&center=true&vCenter=true&random=false&width=600&lines=Hi+there,+I'm+Kitjesen+👋;PhD+Student+@+Fudan+University;Robotics+|+Embodied+AI+|+Systems" alt="Typing SVG" />
 </h1>
 
-<p align="center">
-  <b>PhD student at Fudan University</b> · <b>CEO of <a href="https://github.com/inovxio">穹沛科技 (inovxio)</a></b> · <b>CTO of 大算机器人 (OW)</b>
-</p>
-
 I operate at the intersection of **robotics**, **embodied AI**, and **multidisciplinary system engineering** — bridging the gap between cutting-edge algorithmic research and robust real-world deployment. 
 
 My vision is to engineer the next generation of autonomous agents: machines that not only possess profound theoretical intelligence, but are **structurally reliable, highly adaptive, and genuinely effective** in unstructured, dynamic physical environments. I believe true technological breakthroughs happen when we tightly couple advanced learning algorithms with innovative hardware design, while deeply understanding the human contexts in which these systems operate.

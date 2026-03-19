@@ -75,7 +75,7 @@ Beyond core robotics, I am deeply fascinated by how technology intersects with h
 <h3><img src="https://readme-typing-svg.herokuapp.com/?font=JetBrains+Mono&weight=600&size=24&color=58A6FF&vCenter=true&random=false&width=600&lines=Contact" alt="Contact" /></h3>
 
 - GitHub: [@Kitjesen](https://github.com/Kitjesen)
-- Email: panghongsen@126.com
+- Email: 995632531@qq.com
 
 ---
 
